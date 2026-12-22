@@ -4,3 +4,4 @@
 
  ## Description
  This assignment demonstrates git and github remote repository connection.
+ update README directly on GitHub.
